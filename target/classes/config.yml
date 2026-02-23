@@ -1,0 +1,30 @@
+# ========================================== #
+#            AutoStep Configuration          #
+# ========================================== #
+
+settings:
+  # Height when the plugin is activated.
+  # 1.0 = One full block.
+  # 1.25 = Recommended for maps with many carpets and slabs.
+  step_height_active: 1.25
+
+  # Default Minecraft Vanilla height.
+  # Do not change this unless you have another plugin that modifies this by default.
+  step_height_vanilla: 0.6
+
+  # Should AutoStep be automatically enabled when a player joins the server?
+  enable_on_join: false
+
+  # Enable WorldGuard integration? (Respects the 'autostep' custom flag)
+  use_worldguard: true
+
+messages:
+  prefix: "&8[&eAutoStep&8] "
+  enabled: "&aSmooth step enabled! You will now walk over obstacles."
+  disabled: "&cSmooth step disabled! You have returned to normal movement."
+  enabled_other: "&aSmooth step enabled for &e%player%&a."
+  disabled_other: "&cSmooth step disabled for &e%player%&c."
+  no_permission: "&cYou do not have permission to use this command."
+  only_players: "&cThis command can only be executed by players."
+  player_not_found: "&cPlayer not found or offline."
+  reloaded: "&aConfiguration successfully reloaded."

@@ -1,0 +1,20 @@
+name: AutoStep
+version: '${project.version}'
+main: net.aquiles.autostep.AutoStep
+website: discord.gg/Wq9AHJP6VJ
+api-version: '1.20'
+description: Permite a los jugadores subir bloques enteros de forma fluida sin saltar.
+author: Aquiles
+softdepend: [WorldGuard]
+
+commands:
+  autostep:
+    description: Alterna el modo de paso fluido.
+    aliases: [paso, step]
+    permission: autostep.use
+
+permissions:
+  autostep.use:
+    default: true
+  autostep.admin:
+    default: op
